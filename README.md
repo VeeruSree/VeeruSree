@@ -2,8 +2,6 @@
 
 <img src="assets/banner.svg" width="100%" alt="Veeranna S — Technology, Security and Digital Transformation" />
 
-# Sapavath Veeranna
-
 ### Freelance Technology & Digital Transformation Professional
 
 **Web Development · Cybersecurity · AI & Automation · Data Science · Digital Growth**
