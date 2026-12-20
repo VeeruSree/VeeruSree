@@ -1,6 +1,6 @@
 <div align="center">
 
-# VEERANNA S
+![Veeranna S — Technology and Digital Transformation](assets/banner.svg)
 
 ### Technology & Digital Transformation Professional
 
@@ -18,23 +18,29 @@ Hyderabad, India
 
 ---
 
-## 01 / Professional overview
+## 👨‍💻 01 / Professional overview
 
 I am a multidisciplinary technology professional with 6+ years of overall experience spanning IT operations, administration, web development and digital growth. My recent work focuses on institutional websites, analytics, CRM/ERP workflows, automation and practical cybersecurity engineering.
 
 With an MBA in HR & Marketing and ongoing graduate studies in Data Science, I bring a business-oriented approach to technical delivery: understand the requirement, build, test, measure and improve.
 
-## 02 / Cybersecurity engineering portfolio
+## 🛡️ 02 / Cybersecurity engineering portfolio
 
-| Project | Engineering focus | Repository |
-| :--- | :--- | :--- |
-| **CryptoBOM-Guard** | Cryptographic inventory, risk assessment, TLS evidence, CycloneDX CBOM and post-quantum migration review | [Source](https://github.com/VeeruSree/CryptoBOM-Guard) |
-| **AgentZero** | Zero-trust tool-call authorization, policy decisions and audit evidence | [Private repository](https://github.com/VeeruSree/AgentZero) |
-| **CipherGraph** | Static security analysis and graph-based findings visualization | [Private repository](https://github.com/VeeruSree/CipherGraph) |
+[![CryptoBOM-Guard](assets/crypto.svg)](https://github.com/VeeruSree/CryptoBOM-Guard)
+
+Cryptographic inventory, TLS evidence, CycloneDX CBOM and post-quantum migration review.
+
+[![AgentZero](assets/agent.svg)](https://github.com/VeeruSree/AgentZero)
+
+Zero-trust tool-call authorization, policy decisions and audit evidence. Private repository.
+
+[![CipherGraph](assets/cipher.svg)](https://github.com/VeeruSree/CipherGraph)
+
+Static security analysis and graph-based findings visualization. Private repository.
 
 These are controlled educational prototypes developed as part of practical cybersecurity training. Private project access is available subject to owner approval.
 
-## 03 / Selected digital projects
+## 🌐 03 / Selected digital projects
 
 | Project | Contribution |
 | :--- | :--- |
@@ -44,7 +50,7 @@ These are controlled educational prototypes developed as part of practical cyber
 | [Mount Dios](https://mountdios.com) | Responsive institutional website and enquiry-focused content |
 | [Sriman IT](https://srimanit.com) | Institutional digital presence and responsive web content |
 
-## 04 / Technology & capabilities
+## ⚙️ 04 / Technology & capabilities
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -55,6 +61,16 @@ These are controlled educational prototypes developed as part of practical cyber
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
 | Domain | Capabilities |
 | :--- | :--- |
 | Web engineering | HTML5, CSS3, JavaScript, PHP, Laravel, MySQL, WordPress, Elementor |
@@ -64,7 +80,7 @@ These are controlled educational prototypes developed as part of practical cyber
 | Product development | School ERP, CRM, SaaS workflows and AI-assisted automation |
 | IT operations | Linux, macOS, Windows, system administration and troubleshooting |
 
-## 05 / Professional journey
+## 💼 05 / Professional journey
 
 | Year | Role |
 | :--- | :--- |
@@ -75,14 +91,14 @@ These are controlled educational prototypes developed as part of practical cyber
 | 2015 | MS Info Solutions — Administration, Web & Graphic Designer |
 | 2009 | Naresh IT — Graphic Designer & Administration |
 
-## 06 / Education & continuous learning
+## 🎓 06 / Education & continuous learning
 
 - **M.S. in Data Science** — WorldQuant University (pursuing)
 - **MBA, HR & Marketing** — Osmania University
 - **PG Diploma in Cyber Security & Ethical Hacking** — National Academy of Cyber Security
 - **Cybersecurity training** — Infotact Solutions (ongoing)
 
-## 07 / Let's connect
+## 🤝 07 / Let's connect
 
 Open to opportunities in web development, IT operations, cybersecurity, digital transformation, CRM/ERP and automation.
 
@@ -94,6 +110,6 @@ Open to opportunities in web development, IT operations, cybersecurity, digital 
 
 [Visit VS TechSphere](https://vstechsphere.com)
 
-*Build with purpose. Secure by design. Improve through data.*
+![Build with purpose](assets/footer.svg)
 
 </div>
