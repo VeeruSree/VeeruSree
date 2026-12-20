@@ -4,31 +4,32 @@
 
 # Sapavath Veeranna
 
-### Technology & Digital Transformation Professional
+### Freelance Technology & Digital Transformation Professional
 
 **Web Development · Cybersecurity · AI & Automation · Data Science · Digital Growth**
 
-**6+ Years of Professional Experience**
+**~13 Years of Professional Experience | Independent Freelancer**
 
-![Experience](https://img.shields.io/badge/Overall_experience-6%2B_years-0F766E?style=flat-square)
+![Experience](https://img.shields.io/badge/Experience-Approx._13_years-0F766E?style=flat-square)
+![Freelance](https://img.shields.io/badge/Currently-Freelancing-7C3AED?style=flat-square)
 ![Location](https://img.shields.io/badge/Hyderabad-India-0891B2?style=flat-square)
 ![Availability](https://img.shields.io/badge/Open_to_work-Remote_%7C_Hybrid-059669?style=flat-square)
 
 [**Website**](https://vstechsphere.com) &nbsp;·&nbsp; [**Repositories**](https://github.com/VeeruSree?tab=repositories) &nbsp;·&nbsp; [**WhatsApp**](https://wa.me/918143750467)
 
-**Mobile: +91 81437 50467**
+[![Mobile / WhatsApp](https://img.shields.io/badge/Mobile_%2F_WhatsApp-%2B91_81437_50467-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918143750467)
 
 </div>
 
 ---
 
-## About me
+## 👨‍💻 About me
 
-Technology professional with 6+ years of overall experience across IT operations, administration, web development and digital growth. I build institutional websites, measurable marketing workflows and CRM/ERP solutions while developing practical cybersecurity expertise.
+Independent freelance technology professional with approximately 13 years of overall professional experience across IT operations, administration, web development and digital growth. I build institutional websites, measurable marketing workflows and CRM/ERP solutions while developing practical cybersecurity expertise.
 
 Currently pursuing an M.S. in Data Science at WorldQuant University and cybersecurity training at Infotact Solutions.
 
-## Featured engineering projects
+## 🛡️ Featured engineering projects
 
 <table>
 <tr>
@@ -55,7 +56,7 @@ Static security analysis and graph-based findings visualization.
 
 > Controlled educational prototypes. Access to private repositories requires approval.
 
-## Technical expertise
+## ⚡ Technical expertise
 
 | Discipline | Tools & capabilities |
 | :--- | :--- |
@@ -81,7 +82,7 @@ Static security analysis and graph-based findings visualization.
 
 </div>
 
-## Selected client & digital work
+## 🌐 Selected client & digital work
 
 | Project | Contribution |
 | :--- | :--- |
@@ -91,18 +92,18 @@ Static security analysis and graph-based findings visualization.
 | [Mount Dios](https://mountdios.com) | Responsive institutional website and enquiry-focused content |
 | [Sriman IT](https://srimanit.com) | Institutional digital presence and responsive web content |
 
-## Professional journey
+## 💼 Professional journey
 
 | Year | Experience |
 | :--- | :--- |
-| 2026 | Independent / project-based technology work |
+| Present | Independent Freelancer — Web Development, Digital Growth, CRM/ERP & Automation |
 | 2023 | Cybersec Infotech — Associate, Cyber Security (Internship) |
 | 2019 | YVS Consultancy — HR Manager |
 | 2016 | Vedamai Educational — Manager |
 | 2015 | MS Info Solutions — Administration, Web & Graphic Designer |
 | 2009 | Naresh IT — Graphic Designer & Administration |
 
-## Education & training
+## 🎓 Education & training
 
 - **M.S. Data Science** — WorldQuant University (pursuing)
 - **MBA, HR & Marketing** — Osmania University
