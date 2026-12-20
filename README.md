@@ -8,9 +8,8 @@
 
 **Web Development · Cybersecurity · AI & Automation · Data Science · Digital Growth**
 
-**17-Year Professional Journey | 2009–2026**
+**6+ Years of Professional Experience**
 
-![Career span](https://img.shields.io/badge/Career_span-2009--2026-2563EB?style=flat-square)
 ![Experience](https://img.shields.io/badge/Overall_experience-6%2B_years-0F766E?style=flat-square)
 ![Location](https://img.shields.io/badge/Hyderabad-India-0891B2?style=flat-square)
 ![Availability](https://img.shields.io/badge/Open_to_work-Remote_%7C_Hybrid-059669?style=flat-square)
@@ -92,7 +91,7 @@ Static security analysis and graph-based findings visualization.
 | [Mount Dios](https://mountdios.com) | Responsive institutional website and enquiry-focused content |
 | [Sriman IT](https://srimanit.com) | Institutional digital presence and responsive web content |
 
-## Professional journey | 2009–2026
+## Professional journey
 
 | Year | Experience |
 | :--- | :--- |
