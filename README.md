@@ -27,6 +27,22 @@ Independent freelance technology professional with approximately 13 years of ove
 
 Currently pursuing an M.S. in Data Science at WorldQuant University and cybersecurity training at Infotact Solutions.
 
+## 🌐 Featured Web Development & WordPress Portfolio
+
+Real-world website development and digital delivery contributions by Sapavath Veeranna.
+
+| Website | Development contributions |
+| :--- | :--- |
+| [DPS Jafferguda](https://dpsjafferguda.com) | Institutional website rebuild, responsive page layouts, admissions enquiry forms, CRM workflows, analytics and conversion tracking |
+| [NIMSRC — Nova Medical](https://nimsrc.com) | Home, about and academic page development, question bank layouts, institutional content, SEO/GEO/AEO and admission lead generation |
+| [Mount Dios International School](https://mountdios.com) | Responsive school website, student activity content, social links and enquiry interfaces |
+| [VS TechSphere](https://vstechsphere.com) | WordPress business website, custom theme development, service pages, lead capture and analytics |
+| [Sriman IT](https://srimanit.com) | Institutional digital presence and responsive web content |
+
+**Development capabilities:** WordPress · Elementor · Custom themes · PHP · HTML5 · CSS3 · JavaScript · Responsive UI · Fluent Forms · CRM integration · GA4 · GTM · SEO/GEO/AEO.
+
+These links showcase website contributions, not claims of exclusive ownership or current maintenance. Client source code, credentials and private data are not published here.
+
 ## 🛡️ Featured engineering projects
 
 <table>
@@ -79,16 +95,6 @@ Static security analysis and graph-based findings visualization.
 ![Google_Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
 
 </div>
-
-## 🌐 Selected client & digital work
-
-| Project | Contribution |
-| :--- | :--- |
-| [VS TechSphere](https://vstechsphere.com) | Web solutions, CRM automation, SEO/GEO and school ERP/CRM development |
-| [DPS Jafferguda](https://dpsjafferguda.com) | Website rebuild, admissions workflows and conversion tracking |
-| [NIMSRC](https://nimsrc.com) | Institutional web pages, SEO/GEO/AEO and admission lead generation |
-| [Mount Dios](https://mountdios.com) | Responsive institutional website and enquiry-focused content |
-| [Sriman IT](https://srimanit.com) | Institutional digital presence and responsive web content |
 
 ## 💼 Professional journey
 
